@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #144bb8;
+  --color-background-light: #f6f6f8;
+  --color-background-dark: #111621;
+  --color-warm-sand: #f2eee9;
+  --font-display: "Manrope", sans-serif;
+}
+
+/* react-day-picker v9 variables */
+:root {
+  --rdp-accent-color: var(--color-primary);
+  --rdp-accent-background-color: rgba(20, 75, 184, 0.1);
+  --rdp-day-height: 40px;
+  --rdp-day-width: 40px;
+  --rdp-range_start-background-color: var(--color-primary);
+  --rdp-range_end-background-color: var(--color-primary);
+  --rdp-range_middle-background-color: rgba(20, 75, 184, 0.1);
+  --rdp-selected-background-color: var(--color-primary);
+}
+
+.dark {
+  --rdp-accent-background-color: rgba(20, 75, 184, 0.2);
+  --rdp-range_middle-background-color: rgba(20, 75, 184, 0.2);
+}
+
+.rdp-root {
+  margin: 0 !important;
+}
+
+.rdp-day_button {
+  border-radius: 9999px !important;
+}
+
+body {
+  font-family: var(--font-display);
+  min-height: max(884px, 100dvh);
+}
+
+.hero-gradient {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5));
+}
